@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>...</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brandOrange: "#F48C06",
+              brandBlue: "#2F327D",
+              brandGray: "#696984",
+              brandCyan: "#23BDEE",
+            },
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="text-brandGray bg-white">
+    <header
+      class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center"
+    >
+      <div class="flex items-center gap-2">
+        <span class="text-brandBlue font-bold text-2xl tracking-tight"
+          ><img src="./skilline.png" alt=""
+        /></span>
+      </div>
+      <nav class="hidden md:flex gap-10 font-medium text-brandBlue">
+        <a href="#" class="hover:text-brandOrange">Home</a>
+        <a href="#" class="hover:text-brandOrange">Careers</a>
+        <a href="#" class="hover:text-brandOrange">Blog</a>
+        <a href="#" class="hover:text-brandOrange">About Us</a>
+      </nav>
+      <div class="flex gap-4">
+        <button
+          class="px-6 py-2 font-semibold text-brandGray shadow-sm rounded-full bg-white"
+        >
+          Login
+        </button>
+        <button
+          class="px-6 py-2 font-semibold text-white bg-brandOrange rounded-full shadow-md hover:bg-orange-500"
+        >
+          Sign Up
+        </button>
+      </div>
+    </header>
+
+    <section
+      class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center"
+    >
+      <div>
+        <h1 class="text-5xl md:text-6xl font-bold text-brandBlue leading-tight">
+          <span class="text-brandOrange">Studying</span> Online is now much
+          easier
+        </h1>
+        <p class="mt-6 text-lg text-brandGray max-w-md">
+          Skilline is an interesting platform that will teach you in more
+          interactive ways.
+        </p>
+        <div class="mt-10 flex items-center gap-6">
+          <button
+            class="bg-brandOrange text-white px-8 py-4 rounded-full font-bold shadow-lg hover:bg-orange-500 transition"
+          >
+            Join for free
+          </button>
+          <button class="flex items-center gap-3 font-semibold text-brandBlue">
+            <span
+              class="w-12 h-12 flex items-center justify-center bg-white shadow-xl rounded-full text-brandCyan"
+              >▶</span
+            >
+            Watch how it works
+          </button>
+        </div>
+      </div>
+      <div class="relative">
+        <div
+          class="bg-orange-100 rounded-3xl w-full h-[500px] overflow-hidden relative"
+        >
+          <img
+            src="./odam.png"
+            alt="Student"
+            class="object-cover w-full h-full"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-12 text-center">
+      <p class="text-brandGray text-xl font-medium mb-8">
+        Trusted by 5,000+ Companies Worldwide
+      </p>
+      <div class="flex flex-wrap justify-center gap-12 opacity-50 grayscale">
+        <span class="text-3xl font-bold">Google</span>
+        <span class="text-3xl font-bold">NETFLIX</span>
+        <span class="text-3xl font-bold">airbnb</span>
+        <span class="text-3xl font-bold">amazon</span>
+        <span class="text-3xl font-bold">facebook</span>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-20 text-center">
+      <h2 class="text-4xl font-bold text-brandBlue">
+        What is <span class="text-brandCyan">Skilline?</span>
+      </h2>
+      <p class="mt-6 text-brandGray max-w-2xl mx-auto text-lg">
+        Skilline is a platform that allows educators to create online classes
+        whereby they can store the course materials online; manage assignments,
+        quizzes and exams.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8 mt-16">
+        <div class="relative group cursor-pointer overflow-hidden rounded-3xl">
+          <img
+            src="./odam1.png"
+            class="w-full h-80 object-cover brightness-50 group-hover:scale-105 transition duration-500"
+          />
+          <div
+            class="absolute inset-0 flex flex-col items-center justify-center text-white"
+          >
+            <h3 class="text-2xl font-bold">FOR INSTRUCTORS</h3>
+            <button class="mt-4 border-2 border-white px-6 py-2 rounded-full">
+              Start a class today
+            </button>
+          </div>
+        </div>
+        <div class="relative group cursor-pointer overflow-hidden rounded-3xl">
+          <img
+            src="./odamlar.png"
+            class="w-full h-80 object-cover brightness-50 group-hover:scale-105 transition duration-500"
+          />
+          <div
+            class="absolute inset-0 flex flex-col items-center justify-center text-white"
+          >
+            <h3 class="text-2xl font-bold">FOR STUDENTS</h3>
+            <button class="mt-4 bg-brandCyan px-6 py-2 rounded-full">
+              Enter access code
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="flex flex-col md:flex-row items-center justify-between mb-24 gap-12"
+    >
+      <div class="md:w-1/2">
+        <h3 class="text-3xl font-bold text-brand-dark mb-6">
+          <span class="text-orange-500"> you can do with Skilline</span>
+          Everything you can do in a physical classroom,
+        </h3>
+        <p class="text-lg leading-relaxed mb-6">
+          Skilline’s school management software helps traditional and online
+          schools manage scheduling, attendance, payments and virtual classrooms
+          all in one secure cloud-based system.
+        </p>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img
+          src="./7a80a7af42c44b95173f6bb18529bebd58808a65.jpg"
+          alt="Teacher Tools"
+          class="max-w-full h-auto"
+        />
+      </div>
+    </div>
+
+    <div class="flex px-8 py-4">
+      <h3 class="underline">Learn more</h3>
+    </div>
+
+    <section class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-20">
+          <h2 class="text-4xl font-bold text-brand-dark mb-4">
+            Our <span class="text-brand-orange">Features</span>
+          </h2>
+          <p class="max-w-2xl mx-auto">
+            This very extraordinary feature, can make learning activities more
+            efficient
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col md:flex-row items-center justify-between mb-24 gap-12"
+        >
+          <div class="md:w-1/2">
+            <h3 class="text-3xl font-bold text-brand-dark mb-6">
+              <span class="text-orange-500">Tools</span> For Teachers And
+              Learners
+            </h3>
+            <p class="text-lg leading-relaxed mb-6">
+              Class has a dynamic set of teaching tools built to be deployed and
+              used during class. Teachers can handout assignments in real-time
+              for students to complete and submit.
+            </p>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <img
+              src="./Group 122.png"
+              alt="Teacher Tools"
+              class="max-w-full h-auto"
+            />
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col md:flex-row-reverse items-center justify-between mb-24 gap-12"
+        >
+          <div class="md:w-1/2">
+            <h3 class="text-3xl font-bold text-brand-dark mb-6">
+              Assessments, <span class="text-orange-500">Quizzes</span>, Tests
+            </h3>
+            <p class="text-lg leading-relaxed mb-6">
+              Easily launch live assignments, quizzes, and tests. Student
+              results are automatically entered in the online gradebook.
+            </p>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <img
+              src="./Group 92.png"
+              alt="Assessments"
+              class="max-w-full h-auto"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col md:flex-row items-center justify-between mb-24 gap-12"
+      >
+        <div class="md:w-1/2">
+          <h3 class="text-3xl font-bold text-brand-dark mb-6">
+            <span class="text-orange-500">Class Management</span> Tools for
+            Educators
+          </h3>
+          <p class="text-lg leading-relaxed mb-6">
+            Class provides tools to help run and manage the class such as Class
+            Roster, Attendance, and more. With the Gradebook, teachers can
+            review and grade tests and quizzes in real-time.
+          </p>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            src="./Group 124.png"
+            alt="Teacher Tools"
+            class="max-w-full h-auto"
+          />
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col md:flex-row-reverse items-center justify-between mb-24 gap-12"
+      >
+        <div class="md:w-1/2">
+          <h3 class="text-3xl font-bold text-brand-dark mb-6">
+            One-on-One
+            <span class="text-orange-500">Discussions,</span>
+          </h3>
+          <p class="text-lg leading-relaxed mb-6">
+            Teachers and teacher assistants can talk with students privately
+            without leaving the Zoom environment.
+          </p>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            src="./Group 106.png"
+            alt="Assessments"
+            class="max-w-full h-auto"
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-[#252641] text-white py-16">
+      <div class="container mx-auto px-4 text-center">
+        <div class="flex justify-center items-center gap-4 mb-8">
+          <div class="bg-brand-purple p-2 rounded text-xl font-bold">
+            <img src="./Group 111.png" alt="logo" />
+          </div>
+          <div class="h-6 w-px bg-gray-500"></div>
+          <span class="text-gray-300">Virtual Class for Zoom</span>
+        </div>
+
+        <p class="mb-6 text-gray-300">Subscribe to get our Newsletter</p>
+
+        <form
+          class="flex flex-col sm:flex-row justify-center gap-4 mb-10 max-w-md mx-auto"
+        >
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="bg-transparent border border-gray-600 rounded-full px-6 py-3 flex-grow focus:outline-none focus:border-brand-purple"
+          />
+          <button
+            class="bg-brand-purple hover:bg-opacity-90 px-8 py-3 rounded-full transition-all"
+          >
+            Subscribe
+          </button>
+        </form>
+
+        <div class="flex justify-center gap-6 text-sm text-gray-400 mb-4">
+          <a href="#" class="hover:text-white">Careers</a>
+          <span>|</span>
+          <a href="#" class="hover:text-white">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="hover:text-white">Terms & Conditions</a>
+        </div>
+
+        <p class="text-xs text-gray-500">© 2021 Class Technologies Inc.</p>
+      </div>
+    </footer>
+  </body>
+</html>
